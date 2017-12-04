@@ -11,7 +11,7 @@ Technology
 
 Find out more about the technology we used
 
-[[https://github.com/GharbiRaouf/hhz_hackathon/wiki/Hackathon]]
+[[https://github.com/GharbiRaouf/hhz_hackathon/wiki/Hackathon][Hackathon]]
 
 See how we created a prototype during a hackathon
 
