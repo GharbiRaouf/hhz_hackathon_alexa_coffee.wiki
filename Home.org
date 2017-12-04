@@ -1,3 +1,28 @@
 * Alexa@HHZ
 
 *** We are integrating Alexa Amazon's Voice Assistant in our university.
+
+
+Finding Ideas
+
+Read how we developed and selected application ideas for IoT-based services
+
+Technology
+
+Find out more about the technology we used
+
+[[https://github.com/GharbiRaouf/hhz_hackathon/wiki/Hackathon]]
+
+See how we created a prototype during a hackathon
+
+Minimum Viable Product
+
+Learn about our 3 product ideas and the contribution to the value chain
+
+IoT Methods and Architecture
+
+Learn about IoT methods and architecture
+
+Team
+
+Who is in our team? Who did what?
