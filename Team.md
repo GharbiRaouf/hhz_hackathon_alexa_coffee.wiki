@@ -6,10 +6,10 @@ The team consists of the following team members:
 
 In advance, all tasks were distributed as follows:
 
-* Abderraouf:
-- implementation
-- design and development process
-- IoT architectures
+# * Abderraouf:
+## - implementation
+## - design and development process
+## - IoT architectures
 
 * Valeria:
 - Description MVP
