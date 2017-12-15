@@ -13,7 +13,7 @@ Abderraouf:
 
 Valeria:
 - Description MVP
-- Identify the business-relevant contribution
+- Identify the business-relevant contribution ?
 - Value Proposition and Service Design
 
 Faiez:
