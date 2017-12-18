@@ -15,8 +15,9 @@ Alexa is Amazon’s voice service and the brain behind tens of millions of devic
 The first step in building a new skill is to decide what your skill will do. The functionality you want to implement determines how your skill integrates with the Alexa service and what you need to build. The Alexa Skills Kit supports building different types of skills.
 To implement a new custom Alexa skill we need to implement our built-in intent, you need to add the intent to your intent schema, then add handling for the intent to your code.
 
-Intent Schema
-`{
+- **__Intent Schema:__**
+
+```ruby {
   "intents": [
     {
       "intent": "anleitung"
@@ -40,11 +41,15 @@ Intent Schema
       "intent": "AMAZON.ResumeIntent"
     }
   ]
-}`
+}
+```
 
 Sample Utterances Syntax
 Sample utterances map the phrases the user can speak to the intents you have defined. They are written as lines in a plain text file.
-`anleitung wie mache ich kaffee
+
+- **__Sample Utterances__**
+```
+anleitung wie mache ich kaffee
 anleitung für kaffee
 anleitung kaffee kochen
 anleitung anleitung zum kaffee kochen
@@ -69,6 +74,6 @@ alt ist der kaffee neu
 alt noch frisch
 alt wann kaffee
 alt wann gekocht
-alt noch geniessbar`
-
+alt noch geniessbar
+```
 
