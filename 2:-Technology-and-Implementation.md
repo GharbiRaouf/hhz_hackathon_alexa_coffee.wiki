@@ -10,7 +10,7 @@ Alexa is Amazon’s voice service and the brain behind tens of millions of devic
 
 **_Database for measurements_**
 
-**_Implemenation via Alexa Skill Kit_**
+**_Implementation via Alexa Skill Kit_**
 
 The first step in building a new skill is to decide what your skill will do. The functionality you want to implement determines how your skill integrates with the Alexa service and what you need to build. The Alexa Skills Kit supports building different types of skills.
 To implement a new custom Alexa skill we need to implement our built-in intent, you need to add the intent to your intent schema, then add handling for the intent to your code.
