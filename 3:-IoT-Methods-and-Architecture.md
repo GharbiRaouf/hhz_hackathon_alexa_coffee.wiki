@@ -34,4 +34,4 @@ By asking Alexa for coffee an instant response is given. The user also gets feed
 
 **_Architecture_**
 
-https://github.com/GharbiRaouf/hhz_hackathon_alexa_coffee/blob/master/iot%20architecture.png
+![](https://raw.githubusercontent.com/GharbiRaouf/hhz_hackathon_alexa_coffee/master/iot_architecture.jpg)
