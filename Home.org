@@ -7,14 +7,14 @@
 
 Read how we developed and selected application ideas for IoT-based services
 
-[[https://github.com/GharbiRaouf/hhz_hackathon/wiki/Technology][Technology / Implementation]]
+[[https://github.com/GharbiRaouf/hhz_hackathon_alexa_coffee/wiki/2:-Technology-and-Implementation][Technology / Implementation]]
 
 Find out more about the technology we used for implementation
 
-[[https://github.com/GharbiRaouf/hhz_hackathon/wiki/IoT-Methods-and-Architecture][IoT Methods / Architecture]]
+[[https://github.com/GharbiRaouf/hhz_hackathon_alexa_coffee/wiki/3:-IoT-Methods-and-Architecture][IoT Methods / Architecture]]
 
 Learn about IoT methods and architecture
 
-[[https://github.com/GharbiRaouf/hhz_hackathon/wiki/Team][Team]]
+[[https://github.com/GharbiRaouf/hhz_hackathon_alexa_coffee/wiki/Team][Team]]
 
 Who is in our team? Who did what?
