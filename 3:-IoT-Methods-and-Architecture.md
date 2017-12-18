@@ -31,3 +31,7 @@ The user initiates a predefined process by asking for the coffee machine. A manu
 
 Feedback:
 By asking Alexa for coffee an instant response is given. The user also gets feedback if the question did not contain the required the invocation name to start the Alexa skill. In this case examples of available Alexa skills are given.
+
+**_Architecture_**
+
+https://github.com/GharbiRaouf/hhz_hackathon_alexa_coffee/blob/master/iot%20architecture.png
