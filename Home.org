@@ -3,7 +3,7 @@
 *** We are integrating Alexa Amazon's Voice Assistant in our university.
 
 
-[[https://github.com/GharbiRaouf/hhz_hackathon/wiki/Ideas][Introduction / VPC / MVP]]
+[[https://github.com/GharbiRaouf/hhz_hackathon_alexa_coffee/wiki/1:-Introduction,-VPC-and-MVP][Introduction / VPC / MVP]]
 
 Read how we developed and selected application ideas for IoT-based services
 
