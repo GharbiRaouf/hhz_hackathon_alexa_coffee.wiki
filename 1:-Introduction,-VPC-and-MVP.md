@@ -21,5 +21,8 @@ To let Alexa answer this question no computation or database querying is needed.
 
 ![](https://raw.githubusercontent.com/GharbiRaouf/hhz_hackathon_alexa_coffee/master/VPC_Hackathon.jpg)
 
+For customer jobs we decided to select students as the only customer segment and to neglect the customer segments lecturer and employe. Therefore, the most significant customer jobs are learning and listening on the one hand, and project work and creative work on the other hand.
+
+Into the 'Pains' segment of the VPC we insert real world problems of students. After a draining and exhausting lecture often no more coffee is left and have to be made fresh. It takes long time to make coffee because of the lange amount of water. In the worst case break is over when coffee is ready for drinking.
 
 **_Business relevant contribution_**
