@@ -25,4 +25,12 @@ For customer jobs we decided to select students as the only customer segment and
 
 Into the 'Pains' segment of the VPC we insert real world problems of students. After a draining and exhausting lecture often no more coffee is left and have to be made fresh. It takes long time to make coffee because of the lange amount of water. In the worst case break is over when coffee is ready for drinking.
 
+Therefore we implement the services which are located in the 'Gains' segment von the VPC. Students and lecturers ask Alexa if there is enough coffee for all persons. The result is given in number of cups so coffee can be made before the break if not enough.
+
+As the most important part of the 'Pain Relievers' segment we mention the claim that due to Alexa coffee is always available. Additionally Alexa tells when coffee was made and helps to make coffee by telling the instruction as we point out in 'Gain Creators'.
+
+For 'Products & Services' an Alexa skill has to be implemented on the Amazon echo. Using the voice interface customers' needs can be satisfied. Furthermore the deterrent instruction for making coffee hanging out in the kitchen of HHZ can now be dictated by Alexa to encourage unexperienced students to make coffee on their own.
+
 **_Business relevant contribution_**
+
+As already shown, the most important service we implement is the remote communication with the simple coffee machine. Accordingly to this service, the formerly simple coffee machine gets smart. Using the partner group's scale and database a time function is now added. Also the voice interface, which is the only touchpoint between customers and background processes, enables the implementation of many services. We limit the range of services by letting Alexa answer the questions when (coffee was made), how much (coffee is left) and how (to make coffee). 
