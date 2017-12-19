@@ -31,6 +31,6 @@ As the most important part of the 'Pain Relievers' segment we mention the claim 
 
 For 'Products & Services' an Alexa skill has to be implemented on the Amazon echo. Using the voice interface customers' needs can be satisfied. Furthermore the deterrent instruction for making coffee hanging out in the kitchen of HHZ can now be dictated by Alexa to encourage unexperienced students to make coffee on their own.
 
-**_Business relevant contribution_**
+**Business relevant contribution**
 
 As already shown, the most important service we implement is the remote communication with the simple coffee machine. Accordingly to this service, the formerly simple coffee machine gets smart. Using the partner group's scale and database a time function is now added. Also the voice interface, which is the only touchpoint between customers and background processes, enables the implementation of many services. We limit the range of services by letting Alexa answer the questions when (coffee was made), how much (coffee is left) and how (to make coffee). 
