@@ -7,14 +7,15 @@ The team consists of the following team members:
 In advance, all tasks were distributed as follows:
 
 Abderraouf:
-- implementation
-- design and development process
+- Implementation
+- Design and development process
 - IoT architectures
 
 Valeria:
 - Description MVP
-- Identify the business-relevant contribution ?
+- Identify the business-relevant contribution
 - Value Proposition and Service Design
+- Documentation
 
 Faiez:
 - Presentation: short slide set, demo
