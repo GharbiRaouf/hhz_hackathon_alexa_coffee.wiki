@@ -10,7 +10,7 @@ Alexa is Amazon’s voice service and the brain behind the devices like the Amaz
 
 **_Database for measurements_**
 
-
+_missing description_
 
 **Implementation via Alexa Skill Kit**
 
@@ -77,4 +77,17 @@ best wer ist der kaffee chef
 
 **_Implementation via AWS Lambda_**
 
-_Description of functions_
+
+We used the Lambda console to create a new Lambda function and do basic testing. By using a blueprint to create a new function with code for a basic function we implemented a skill in Node.js. After entering Name and Description for the function, we selected the Role for the function. This defines the AWS resources the function can access. 
+
+We manually tested a Lambda function in the Lambda console by sending sample JSON events formatted in the same way as requests sent by Alexa. Sample events are provided for testing within the console. We used these events as a starting point and modified them to represent requests that the Alexa service would send to our own function. After the function runs, the Execution result section shows the response returned by the function, in JSON format. One should see a response appropriate for the request pasted into the Sample event box.
+
+
+Configuring the Alexa Skills Kit trigger granted Alexa the necessary invocation permissions for our function.
+Also we implemented a request handler within the code. Most of the coding tasks for the cloud-based service for a custom skill are related to:
+
+- Handling the different types of requests sent by the Alexa service.
+- Optionally sending intermediate content to the user before returning a full response, such as a message indicating that Alexa is working on the user’s request.
+- Returning appropriate responses to these requests.
+
+_extract of code add here_
