@@ -90,7 +90,7 @@ Also we implemented a request handler within the code. Most of the coding tasks 
 - Optionally sending intermediate content to the user before returning a full response, such as a message indicating that Alexa is working on the user’s request.
 - Returning appropriate responses to these requests.
 
-- **__Sample Utterances__**
+- Sample Utterances
 ```
 
 'use strict';
