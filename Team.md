@@ -15,7 +15,7 @@ Valeria:
 - Description MVP
 - Identify the business-relevant contribution
 - Value Proposition and Service Design
-- IoT Methods an Living Lab
+- IoT Methods and Living Lab
 
 Faiez:
 - Presentation: short slide set, demo
