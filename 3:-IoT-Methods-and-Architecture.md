@@ -36,4 +36,9 @@ By asking Alexa for coffee an instant response is given. The user also gets feed
 
 ![](https://raw.githubusercontent.com/GharbiRaouf/hhz_hackathon_alexa_coffee/master/iot_architecture.jpg)
 
-_missing description_
+to start the process of acquiring a service from the smart home device Alexa the user is starting a pending request in the form of a predefined command already set in the echo/dot service by asking « Alex, Ask for … »
+The request is being transmitted vocally from the user into the receiver of the device.
+The request voice stream is being transmitted to AVS known for Alexa Voice Service AVS which first identifies skill name, analyses & understands the request then sends custom Alex skill a structured representation of the user’s Request.
+After the treatment of the voice stream from the cloud, the request is forwarded to the Alexa Skill kit which handles and processes it then returns a text, image or an optical digitalised response to the Micro services controlled by an API Gateway & management. 
+The feed-back is transmitted to the AWS Lambda which affords a less computing in the cloud, the cloud converts then the returned text into a speech and streams it back to the Echo/Dot device via the Alexa voice services.
+The Echo/Dot device rebuilds the the stream into a response voice stream than forward it back to the user.
