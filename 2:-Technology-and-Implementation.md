@@ -8,16 +8,12 @@ AWS Lambda runs the code without provisioning or managing servers. Only the cons
 
 Alexa is Amazon’s voice service and the brain behind the devices like the Amazon Echo, Echo Dot, and Echo Show. Alexa provides capabilities, or skills, that enable customers to create a more personalized experience. There are now more than 25,000 skills from companies like Starbucks, Uber, and Capital One as well as other innovative designers and developers.
 
-**_Database for measurements_**
-
-_missing description_
-
 **Implementation via Alexa Skill Kit**
 
 The first step in building a new skill is to decide what the skill will do. The functionality is wanted to implement determines how the skill integrates with the Alexa service and what is needed to build. The Alexa Skill Kit supports building different types of skills.
 To implement a new custom Alexa skill we needed to implement our built-in intent, add the intent to the intent schema and then add handling for the intent to the code.
 
-- **__Intent Schema:__**
+- **Intent Schema:**
 
 ```ruby {
   "intents": [
@@ -45,7 +41,7 @@ To implement a new custom Alexa skill we needed to implement our built-in intent
 
 Utterances map the phrases the user can speak to the intents which have been defined. They are written as lines in a plain text file.
 
-- **__Sample Utterances__**
+- **Sample Utterances**
 ```
 anleitung wie mache ich kaffee
 anleitung für kaffee
@@ -75,7 +71,7 @@ alt noch geniessbar
 best wer ist der kaffee chef
 ```
 
-**_Implementation via AWS Lambda_**
+**Implementation via AWS Lambda**
 
 
 We used the Lambda console to create a new Lambda function and do basic testing. By using a blueprint to create a new function with code for a basic function we implemented a skill in Node.js. After entering Name and Description for the function, we selected the Role for the function. This defines the AWS resources the function can access. 
@@ -92,7 +88,7 @@ Also we implemented a request handler within the code. Most of the coding tasks 
 
 - Sample Utterances
 
- **_AWS Lambda Code_**
+ **AWS Lambda Code**
 ```
 
 'use strict';
