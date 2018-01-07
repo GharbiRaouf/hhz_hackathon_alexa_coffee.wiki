@@ -15,12 +15,12 @@ Valeria:
 - Description MVP
 - Identify the business-relevant contribution
 - Value Proposition and Service Design
-- Documentation
+- IoT Methods an Living Lab
 
 Faiez:
 - Presentation: short slide set, demo
 - Contribution to the Value Chain
-
+- Description of Architecture
 
 
 
